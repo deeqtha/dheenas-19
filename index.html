@@ -57,8 +57,11 @@
 const SUPABASE_URL = 'https://xghgrfhkqbvirmzcuxci.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_yrYUHdbRZ9TgpKj2SZNJgg_LwmiRVfH';
 const PASSWORD = 'nasty19';
-let db = null; if (SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('YOUR_') && !SUPABASE_KEY.includes('YOUR_')) {  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);}
-function showDheena(){gate.classList.add('hidden');lettersPage.classList.add('hidden');dheenaPage.classList.remove('hidden');window.scrollTo(0,0)}
+let db = null;
+
+if (SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('YOUR_') && !SUPABASE_KEY.includes('YOUR_')) {
+  db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+}function showDheena(){gate.classList.add('hidden');lettersPage.classList.add('hidden');dheenaPage.classList.remove('hidden');window.scrollTo(0,0)}
 function showLetters(){gate.classList.add('hidden');dheenaPage.classList.add('hidden');lettersPage.classList.remove('hidden');window.scrollTo(0,0);loadNotes('visitorNotes')}
 function goHome(){gate.classList.remove('hidden');lettersPage.classList.add('hidden');dheenaPage.classList.add('hidden');window.scrollTo(0,0)}
 function unlockNotes(){if(document.getElementById('password').value===PASSWORD){document.getElementById('passFeedback').textContent='Unlocked. You are very loved.';document.getElementById('notesArea').classList.remove('hidden');loadNotes('dheenaNotes');document.getElementById('notesArea').scrollIntoView({behavior:'smooth'})}else document.getElementById('passFeedback').textContent='Not quite, birthday girl. Try again.'}
