@@ -1,27 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Happy Nasty 19th, Dheena</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Nunito:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
 :root{--bg:#18090b;--red:#8f1425;--deep:#3d0a12;--gold:#cba75d;--pale:#f3dfb5;--cream:#f6ead7;--muted:#c3a9a2;--line:rgba(203,167,93,.4)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#18090b;color:var(--cream);font-family:'Nunito',sans-serif;min-height:100vh}button,input,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}.page{min-height:100vh;position:relative;overflow:hidden;padding:clamp(18px,5vw,60px)}.center{display:flex;align-items:center;justify-content:center;text-align:center}.title{font-family:'Dancing Script',cursive;font-weight:600;letter-spacing:.015em}.gold{color:var(--gold)}.ornament{color:#d4b46c;letter-spacing:.25em;font-size:.72rem;text-transform:uppercase}.divider{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto}
-/* First gate: floral, warm and welcoming */
-#gate{min-height:100svh;background:radial-gradient(ellipse at 50% 0,#671322 0,#2c0c13 38%,#18090b 75%)}.gate-card{width:min(690px,100%);padding:clamp(35px,6vw,60px) 24px;border:1px solid var(--line);background:linear-gradient(145deg,#3a1119d9,#1b090ddf);box-shadow:0 20px 60px #0005;position:relative}.gate-card:before,.gate-card:after{content:'';position:absolute;width:34px;height:34px;border:1px solid #bd7d40;border-radius:50%;opacity:.65}.gate-card:before{top:12px;left:17px}.gate-card:after{bottom:12px;right:17px}.gate-title{font-size:clamp(3.4rem,10vw,6rem);line-height:.9;margin:25px 0 17px;color:#edce89;text-shadow:0 4px 20px #8b301c44}.gate-sub{font-family:'Dancing Script',cursive;font-size:1.25rem;color:#dfb5a6;letter-spacing:.12em;font-size:.75rem;text-transform:uppercase;margin-bottom:28px}.choice{width:min(430px,100%);display:block;margin:12px auto;padding:17px;background:#300c16;color:var(--cream);border:1px solid #a76e45;letter-spacing:.045em;transition:.2s}.choice:hover{background:#77192b;color:#fff0d2;border-color:#e3bd72;transform:translateY(-2px)}.choice .num{color:#e2bd72;margin-right:12px}.gate-flower{position:absolute;width:clamp(90px,18vw,190px);height:auto;object-fit:contain;opacity:.75;filter:drop-shadow(0 6px 10px #120307)}.gate-flower.one{top:8%;left:5%;transform:rotate(-16deg)}.gate-flower.two{bottom:8%;right:5%;transform:rotate(15deg)}
-/* Birthday room: red flowers + golden furniture + sunlight */
+
+/* First gate */
+#gate{min-height:100svh;background:radial-gradient(ellipse at 50% 0,#671322 0,#2c0c13 38%,#18090b 75%)}.gate-card{width:min(690px,100%);padding:clamp(35px,6vw,60px) 24px;border:1px solid var(--line);background:linear-gradient(145deg,#3a1119d9,#1b090ddf);box-shadow:0 20px 60px #0005;position:relative}.gate-card:before,.gate-card:after{content:'';position:absolute;width:34px;height:34px;border:1px solid #bd7d40;border-radius:50%;opacity:.65}.gate-card:before{top:12px;left:17px}.gate-card:after{bottom:12px;right:17px}.gate-title{font-size:clamp(3.4rem,10vw,6rem);line-height:.9;margin:25px 0 17px;color:#edce89;text-shadow:0 4px 20px #8b301c44}.gate-sub{font-family:'Dancing Script',cursive;color:#dfb5a6;letter-spacing:.12em;font-size:.75rem;text-transform:uppercase;margin-bottom:28px}.choice{width:min(430px,100%);display:block;margin:12px auto;padding:17px;background:#300c16;color:var(--cream);border:1px solid #a76e45;letter-spacing:.045em;transition:.2s}.choice:hover{background:#77192b;color:#fff0d2;border-color:#e3bd72;transform:translateY(-2px)}.choice .num{color:#e2bd72;margin-right:12px}.gate-flower{position:absolute;width:clamp(90px,18vw,190px);height:auto;object-fit:contain;opacity:.75;filter:drop-shadow(0 6px 10px #120307)}.gate-flower.one{top:8%;left:5%;transform:rotate(-16deg)}.gate-flower.two{bottom:8%;right:5%;transform:rotate(15deg)}
+
+/* Birthday room */
 #dheenaPage{background:radial-gradient(ellipse at 50% 5%,#87351a 0,#4a1016 25%,#22090f 62%,#17080b 100%)}.birthday-room{max-width:1120px;margin:auto;position:relative}.hero{min-height:88svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;padding:35px 10px}.hero h1{font-size:clamp(3.5rem,11vw,8rem);line-height:.85;margin:20px 0;color:#f1d28b;text-shadow:0 5px 25px #41100b;max-width:920px}.hero .birthday{font-size:clamp(1.4rem,4vw,2.5rem);letter-spacing:.08em;color:#fff0cc}.hero p{color:#e6c68a;letter-spacing:.13em;text-transform:uppercase;font-size:.72rem}.floating{position:absolute;pointer-events:none;animation:float 8s ease-in-out infinite}.floating:nth-child(2){animation-delay:1.7s}.floating:nth-child(3){animation-delay:3.2s}.balloon{width:46px;height:60px;border-radius:50% 50% 48% 48%;background:radial-gradient(circle at 30% 25%,#f5d78b,#bd842f 72%,#875018);box-shadow:0 0 20px #b97c2550;position:relative}.balloon:after{content:'';position:absolute;width:1px;height:85px;background:#d0ad68;top:58px;left:50%}.balloon.red{background:radial-gradient(circle at 30% 25%,#ff9294,#9f2335 68%,#59101c)}.balloon.left{left:8%;top:20%}.balloon.right{right:9%;top:28%;transform:scale(.85)}.balloon.low{right:20%;bottom:18%;transform:scale(.65)}@keyframes float{0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -18px;rotate:4deg}}
-.flower{position:absolute;font-size:clamp(2.5rem,5vw,4.5rem);opacity:.9;filter:drop-shadow(0 5px 8px #160308)}.flower.a{left:3%;bottom:13%;transform:rotate(-20deg)}.flower.b{right:4%;top:13%;transform:rotate(22deg)}.flower.c{left:15%;top:5%;width:clamp(65px,12vw,130px)}.flower.d{right:16%;bottom:5%;width:clamp(90px,15vw,170px);transform:rotate(-15deg)}
-/* ornamental furniture silhouettes */
+.flower{position:absolute;font-size:clamp(2.5rem,5vw,4.5rem);opacity:.9;filter:drop-shadow(0 5px 8px #160308)}.flower.a{left:3%;bottom:13%;transform:rotate(-20deg)}.flower.b{right:4%;top:13%;transform:rotate(22deg)}.flower.c{left:15%;top:5%;width:clamp(65px,12vw,130px)}.flower.d{right:16%;bottom:5%;width:clamp(90px,15vw,170px)}
+
+/* Furniture */
 .furniture{position:absolute;bottom:0;pointer-events:none;opacity:.28;filter:drop-shadow(0 0 8px #7b441b)}.furniture.left,.furniture.right{width:clamp(70px,12vw,120px);height:150px;border:5px double #d6a64e;border-radius:48% 48% 10% 10%;background:linear-gradient(90deg,transparent 40%,#d6a64e33 48%,transparent 55%)}.furniture.left{left:1%}.furniture.right{right:1%;transform:scaleX(-1)}.furniture.centerpiece{bottom:2%;left:50%;transform:translateX(-50%);width:clamp(80px,14vw,140px);height:90px;border:4px double #d6a64e;border-radius:50% 50% 8% 8%;opacity:.22}
 .scrollhint{margin-top:30px;color:#d4b46c;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}.password-section{min-height:65vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:65px 0}.password-card{width:min(460px,100%);padding:35px 24px;border:1px solid var(--line);background:#2b0b11cc;box-shadow:0 15px 40px #0003}.password-card h2{font-size:clamp(2.3rem,7vw,3.3rem);margin:10px 0;color:var(--gold)}.password-card p{color:var(--muted);line-height:1.6}.field{background:#1a090d;border:1px solid #75402c;color:var(--cream);padding:13px 14px;width:100%;outline:none}.field:focus{border-color:var(--gold)}.gold-btn{background:linear-gradient(135deg,#efd18b,#b37a32);border:0;color:#251006;padding:13px 22px;font-weight:600;letter-spacing:.07em;margin-top:12px}.feedback{color:#edb3a9;min-height:1.3em;margin-top:10px}
-/* Personal photo slots */
+
+/* Photo styles */
 .photo-section{padding:45px 0 70px;text-align:center}.photo-section h2{font-size:clamp(2.5rem,7vw,4rem);color:#edce89;margin:10px 0}.photo-section .intro{color:#d7b9ad;max-width:650px;margin:0 auto 25px;line-height:1.7}.photo-tools{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:18px auto}.photo-tools label,.photo-tools button{display:inline-block;border:1px solid #c6a057;background:#2b0c14;color:#f1dfc4;padding:11px 15px;font-size:.8rem}.photo-tools input{display:none}.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;max-width:950px;margin:25px auto}.photo-tile{border:1px solid var(--line);background:#270b12;padding:9px;position:relative;min-height:230px}.photo-tile img{width:100%;height:240px;object-fit:cover;display:block}.photo-tile .placeholder{height:240px;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#b98b65;gap:10px;background:linear-gradient(145deg,#48131e,#230b12);font-size:2rem}.photo-tile .tile-caption{font-family:'Dancing Script',cursive;font-size:1.6rem;color:#e9ca89;padding:10px 5px 4px}.photo-tile .remove{position:absolute;top:12px;right:12px;background:#22070dc9;border:1px solid #c59b56;color:#f4ddaf;padding:5px 8px;font-size:.7rem}
+
 #lettersPage{background:radial-gradient(ellipse at 50% 0,#4a111e,#18090b 70%)}.letters-wrap{max-width:980px;margin:0 auto;padding:30px 0}.letters-head{text-align:center;margin-bottom:35px}.letters-head h1{font-size:clamp(3rem,9vw,6rem);line-height:.9;color:#e9ca86;margin:15px 0}.letters-head p{color:#d3b3a8;letter-spacing:.09em;font-size:.76rem}.letter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:35px 0}.letter-card{border:1px solid var(--line);background:linear-gradient(150deg,#3b111b,#1d090e);padding:22px;box-shadow:0 8px 24px #0002}.letter-card .from{color:#d8b76e;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem}.letter-card h3{font-family:'Dancing Script',cursive;font-size:2.2rem;font-weight:600;margin:12px 0}.letter-card p{white-space:pre-wrap;line-height:1.65;color:#e0cfc6}.letter-card img{width:100%;max-height:330px;object-fit:contain;background:#150609;margin:10px 0}.caption{font-style:italic;color:#d6ad72!important;font-size:.9rem}.empty{color:#d1b2a8;border:1px dashed var(--line);padding:30px;text-align:center}.back{background:none;border:1px solid var(--line);color:#d7b86e;padding:10px 16px;margin:20px 0}.form-section{border:1px solid var(--line);padding:clamp(18px,4vw,32px);background:#2a0b12;margin:35px 0}.form-section h2{font-family:'Dancing Script',cursive;font-size:3.2rem;color:#e8c77d;margin:0 0 10px}.form-section label{display:block;color:#d6b975;font-size:.8rem;letter-spacing:.09em;margin:18px 0 8px;text-transform:uppercase}.form-section textarea{min-height:160px;resize:vertical}.form-section input[type=file]{color:#c6a99e;padding:10px 0}.note-small{color:#c5a7a0;font-size:.85rem;line-height:1.5}.status{color:#e8c77d;margin-top:12px;min-height:1.4em}.footer{text-align:center;color:#9c7677;font-size:.7rem;letter-spacing:.12em;padding:35px 0}.loading{opacity:.65}.admin-note{color:#a98c80;font-size:.8rem;line-height:1.5;margin:12px auto;max-width:700px}
 @media(max-width:600px){.page{padding:17px}.gate-card{padding:42px 17px}.balloon.left{left:2%;top:12%}.balloon.right{right:2%;top:22%}.flower.a{left:0}.flower.b{right:0}.photo-tile img,.photo-tile .placeholder{height:210px}}
 </style>
 </head>
 <body>
+
 <section id="gate" class="page center">
  <img class="gate-flower one flower-art" src="assets/hibiscus.png" alt="Red hibiscus"><img class="gate-flower two flower-art" src="assets/hibiscus.png" alt="Red hibiscus">
  <div class="gate-card"><div class="ornament">A little floral invitation</div><h1 class="title gate-title">WHO ARE<br>YOU?</h1><div class="gate-sub">Choose your entrance</div>
@@ -30,6 +37,7 @@
   <div class="divider"></div><div class="ornament">Made for Dheena</div>
  </div>
 </section>
+
 <section id="dheenaPage" class="page hidden"><div class="birthday-room">
  <div class="hero"><div class="floating balloon left"></div><div class="floating balloon red right"></div><div class="floating balloon low"></div>
   <img class="flower a flower-art" src="assets/hibiscus.png" alt="Red hibiscus"><img class="flower b flower-art" src="assets/hibiscus.png" alt="Red hibiscus"><img class="flower c flower-art" src="assets/hibiscus.png" alt="Red hibiscus"><img class="flower d flower-art" src="assets/tulip.png" alt="Red tulip">
@@ -41,6 +49,7 @@
  <section id="notesArea" class="hidden"><div class="letters-head"><div class="ornament">A collection of people who adore you</div><h1 class="title">All the love,<br>in one place.</h1><p>Letters, memories & little pieces of forever.</p></div><div id="dheenaNotes" class="letter-grid"></div></section>
  <div class="footer">MADE WITH LOVE, AND A LITTLE DRAMA</div>
 </div></section>
+
 <section id="lettersPage" class="page hidden"><div class="letters-wrap"><button class="back" onclick="goHome()">← Back</button>
  <div class="letters-head"><div class="ornament">For the girl who makes life brighter</div><h1 class="title">Letters to<br>Dheena</h1><p>Leave her a piece of your heart.</p></div>
  <form class="form-section" id="letterForm"><h2 class="title">Leave something lovely</h2><p class="note-small">Send a note, a memory, a photo, or all three. Add another whenever you want.</p>
@@ -49,11 +58,11 @@
   <label>Photo (optional)</label><input type="file" id="photo" accept="image/*"><label>Caption for your photo (optional)</label><input class="field" id="caption" maxlength="250" placeholder="A memory worth keeping…">
   <button class="gold-btn" type="submit" id="sendBtn">SEND TO DHEENA</button><div class="status" id="formStatus"></div>
  </form>
- <div class="letters-head"><h2 class="title gold" style="font-size:3rem">Messages left here</h2><p>Other little love notes</p></div><div id="visitorNotes" class="letter-grid"></div><div class="footer">THANK YOU FOR LOVING OUR DHEENA</div>
+ <div class="footer">THANK YOU FOR LOVING OUR DHEENA</div>
 </div></section>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-// SUPABASE: Replace with your project URL and anon/publishable key when connecting the guestbook.
 const SUPABASE_URL = 'https://xghgrfhkqbvirmzcuxci.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_yrYUHdbRZ9TgpKj2SZNJgg_LwmiRVfH';
 const PASSWORD = 'nasty19';
@@ -61,13 +70,172 @@ let db = null;
 
 if (SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('YOUR_') && !SUPABASE_KEY.includes('YOUR_')) {
   db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-}function showDheena(){gate.classList.add('hidden');lettersPage.classList.add('hidden');dheenaPage.classList.remove('hidden');window.scrollTo(0,0)}
-function showLetters(){gate.classList.add('hidden');dheenaPage.classList.add('hidden');lettersPage.classList.remove('hidden');window.scrollTo(0,0);loadNotes('visitorNotes')}
-function goHome(){gate.classList.remove('hidden');lettersPage.classList.add('hidden');dheenaPage.classList.add('hidden');window.scrollTo(0,0)}
-function unlockNotes(){if(document.getElementById('password').value===PASSWORD){document.getElementById('passFeedback').textContent='Unlocked. You are very loved.';document.getElementById('notesArea').classList.remove('hidden');loadNotes('dheenaNotes');document.getElementById('notesArea').scrollIntoView({behavior:'smooth'})}else document.getElementById('passFeedback').textContent='Not quite, birthday girl. Try again.'}
-document.getElementById('password').addEventListener('keydown',e=>{if(e.key==='Enter')unlockNotes()});
-function cardHTML(note){const card=document.createElement('article');card.className='letter-card';const from=document.createElement('div');from.className='from';from.textContent='A letter from '+(note.sender||'Someone');card.appendChild(from);if(note.message){const msg=document.createElement('p');msg.textContent=note.message;card.appendChild(msg)}if(note.image_url){const img=document.createElement('img');img.src=note.image_url;img.alt='Photo shared for Dheena';img.loading='lazy';card.appendChild(img)}if(note.caption){const cap=document.createElement('p');cap.className='caption';cap.textContent=note.caption;card.appendChild(cap)}return card}
-async function loadNotes(target){const container=document.getElementById(target);container.innerHTML='';if(!db){container.innerHTML='<div class="empty">The guestbook is not connected yet. Connect Supabase to receive and display notes.</div>';return}container.innerHTML='<div class="empty">Loading love…</div>';const {data,error}=await db.from('birthday_notes').select('*').order('created_at',{ascending:false});container.innerHTML='';if(error){container.innerHTML='<div class="empty">Could not load notes. Check the Supabase setup.</div>';console.error(error);return}if(!data||!data.length){container.innerHTML='<div class="empty">No letters yet. The first one could be yours.</div>';return}data.forEach(n=>container.appendChild(cardHTML(n)))}
-document.getElementById('letterForm').addEventListener('submit',async e=>{e.preventDefault();const status=document.getElementById('formStatus'),btn=document.getElementById('sendBtn');if(!db){status.textContent='Guestbook is not connected yet. Set up Supabase first.';return}btn.disabled=true;btn.classList.add('loading');status.textContent='Sending your love…';let image_url=null;const file=document.getElementById('photo').files[0];try{if(file){if(file.size>6*1024*1024)throw new Error('Please choose an image under 6 MB.');const ext=(file.name.split('.').pop()||'jpg').replace(/[^a-z0-9]/gi,'').toLowerCase();const path=`${crypto.randomUUID()}.${ext}`;const {error:uploadError}=await db.storage.from('birthday-photos').upload(path,file,{contentType:file.type,upsert:false});if(uploadError)throw uploadError;image_url=db.storage.from('birthday-photos').getPublicUrl(path).data.publicUrl}const note={sender:document.getElementById('sender').value.trim(),message:document.getElementById('message').value.trim(),image_url,caption:document.getElementById('caption').value.trim()};const {error}=await db.from('birthday_notes').insert(note);if(error)throw error;status.textContent='Your note has been added. Thank you for loving her! ·';document.getElementById('letterForm').reset();await loadNotes('visitorNotes')}catch(err){console.error(err);status.textContent=err.message||'Something went wrong. Try again.'}finally{btn.disabled=false;btn.classList.remove('loading')}});
+}
+
+const gate=document.getElementById('gate'),
+dheenaPage=document.getElementById('dheenaPage'),
+lettersPage=document.getElementById('lettersPage');
+
+function showDheena(){
+  gate.classList.add('hidden');
+  lettersPage.classList.add('hidden');
+  dheenaPage.classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+
+function showLetters(){
+  gate.classList.add('hidden');
+  dheenaPage.classList.add('hidden');
+  lettersPage.classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+
+function goHome(){
+  gate.classList.remove('hidden');
+  lettersPage.classList.add('hidden');
+  dheenaPage.classList.add('hidden');
+  window.scrollTo(0,0);
+}
+
+function unlockNotes(){
+  if(document.getElementById('password').value===PASSWORD){
+    document.getElementById('passFeedback').textContent='Unlocked. You are very loved.';
+    document.getElementById('notesArea').classList.remove('hidden');
+    loadNotes('dheenaNotes');
+    document.getElementById('notesArea').scrollIntoView({behavior:'smooth'});
+  }else{
+    document.getElementById('passFeedback').textContent='Not quite, birthday girl. Try again.';
+  }
+}
+
+document.getElementById('password').addEventListener('keydown',e=>{
+  if(e.key==='Enter')unlockNotes();
+});
+
+function cardHTML(note){
+  const card=document.createElement('article');
+  card.className='letter-card';
+  const from=document.createElement('div');
+  from.className='from';
+  from.textContent='A letter from '+(note.sender||'Someone');
+  card.appendChild(from);
+
+  if(note.message){
+    const msg=document.createElement('p');
+    msg.textContent=note.message;
+    card.appendChild(msg);
+  }
+
+  if(note.image_url){
+    const img=document.createElement('img');
+    img.src=note.image_url;
+    img.alt='Photo shared for Dheena';
+    img.loading='lazy';
+    card.appendChild(img);
+  }
+
+  if(note.caption){
+    const cap=document.createElement('p');
+    cap.className='caption';
+    cap.textContent=note.caption;
+    card.appendChild(cap);
+  }
+  return card;
+}
+
+async function loadNotes(target){
+  const container=document.getElementById(target);
+  container.innerHTML='';
+
+  if(!db){
+    container.innerHTML='<div class="empty">The guestbook is not connected yet. Connect Supabase to receive and display notes.</div>';
+    return;
+  }
+
+  container.innerHTML='<div class="empty">Loading love…</div>';
+
+  const {data,error}=await db.from('birthday_notes')
+    .select('*')
+    .order('created_at',{ascending:false});
+
+  container.innerHTML='';
+
+  if(error){
+    container.innerHTML='<div class="empty">Could not load notes. Check the Supabase setup.</div>';
+    console.error(error);
+    return;
+  }
+
+  if(!data||!data.length){
+    container.innerHTML='<div class="empty">No letters yet. The first one could be yours.</div>';
+    return;
+  }
+
+  data.forEach(n=>container.appendChild(cardHTML(n)));
+}
+
+document.getElementById('letterForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+
+  const status=document.getElementById('formStatus');
+  const btn=document.getElementById('sendBtn');
+
+  if(!db){
+    status.textContent='Guestbook is not connected yet. Set up Supabase first.';
+    return;
+  }
+
+  btn.disabled=true;
+  btn.classList.add('loading');
+  status.textContent='Sending your love…';
+
+  let image_url=null;
+  const file=document.getElementById('photo').files[0];
+
+  try{
+    if(file){
+      if(file.size>6*1024*1024){
+        throw new Error('Please choose an image under 6 MB.');
+      }
+
+      const ext=(file.name.split('.').pop()||'jpg')
+        .replace(/[^a-z0-9]/gi,'')
+        .toLowerCase();
+
+      const path=`${crypto.randomUUID()}.${ext}`;
+
+      const {error:uploadError}=await db.storage
+        .from('birthday-photos')
+        .upload(path,file,{contentType:file.type,upsert:false});
+
+      if(uploadError)throw uploadError;
+
+      image_url=db.storage
+        .from('birthday-photos')
+        .getPublicUrl(path).data.publicUrl;
+    }
+
+    const note={
+      sender:document.getElementById('sender').value.trim(),
+      message:document.getElementById('message').value.trim(),
+      image_url,
+      caption:document.getElementById('caption').value.trim()
+    };
+
+    const {error}=await db.from('birthday_notes').insert(note);
+    if(error)throw error;
+
+    status.textContent='Your note has been added. Thank you for loving her! ·';
+    document.getElementById('letterForm').reset();
+
+  }catch(err){
+    console.error(err);
+    status.textContent=err.message||'Something went wrong. Try again.';
+  }finally{
+    btn.disabled=false;
+    btn.classList.remove('loading');
+  }
+});
 </script>
-</body></html>
+</body>
+</html>
